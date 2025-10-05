@@ -1,0 +1,21 @@
+
+https://storybook.js.org/
+
+https://app.pluralsight.com/library/courses/storybook-getting-started/table-of-contents
+
+mkdir manual-storybook
+cd manual-storybook
+npm init -y
+
+npm i -s react react-dom
+
+npm i @storybook/react -D
+
+npm i babel-loader @babel/core -D
+
+npm run storybook
+
+npm view @storybook/test versions --json
+
+
+
